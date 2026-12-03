@@ -1,0 +1,10 @@
+data/train.csv
+data/validation.csv
+data/test.csv
+train.csv
+validation.csv
+test.csv
+*.zip
+arabert_*/
+__pycache__/
+.ipynb_checkpoints/
